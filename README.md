@@ -1,0 +1,38 @@
+# inertia-native-ios
+
+> Inertia Native iOS Swift package: Navigator, shared WKWebView + snapshot cache, path configuration, bridge components, native error/auth/recovery. Models Hotwire Native iOS; zero Turbo dependency.
+
+Part of the **Inertia Native** project — an open-source toolkit for shipping native iOS & Android apps powered by an existing Laravel + Inertia.js application, modelled on (but not depending on) Hotwire Native.
+
+## Project documents
+- [PRD](https://github.com/SteveCrickmar/inp-protocol/blob/main/docs/01-prd-inertia-native.md)
+- [Technical Specification](https://github.com/SteveCrickmar/inp-protocol/blob/main/docs/02-technical-spec-inertia-native.md) (normative)
+- [Task Breakdown](https://github.com/SteveCrickmar/inp-protocol/blob/main/docs/03-task-breakdown.md)
+
+## Toolchain baseline (OC-8)
+Xcode 16+, Swift 5.10, SwiftPM, XCTest/XCUITest, SwiftFormat. Targets iOS 16+.
+
+## Working conventions
+- **OC-1:** one task → one branch (`task/<ID>-slug`) → one PR; no task touches more than one repo.
+- **OC-3:** the [protocol spec](https://github.com/SteveCrickmar/inp-protocol) is law. Conformance fixtures are vendored read-only at the ref in `INP_SPEC_REF`.
+- See the [task breakdown](https://github.com/SteveCrickmar/inp-protocol/blob/main/docs/03-task-breakdown.md) §0 for the full operating conventions and Definition of Done (OC-2).
+
+## Tasks tracked in this repo
+- **I3.1** — Repo scaffold
+- **I3.10** — Signals (native side)
+- **I3.11** — XCUITest suite vs demo app
+- **I3.2** — Session: webview, codec, injection, UA
+- **I3.3** — ScreenViewController, re-parenting & SnapshotCache
+- **I3.4** — Navigator, proposals & delegate
+- **I3.5** — PathConfiguration loader
+- **I3.6** — WebView policy layer
+- **I3.7** — Errors, auth hook, process recovery
+- **I3.8** — Bridge registry & BridgeComponent base
+- **I3.9** — Conformance runner (iOS)
+- **R6.1** — Cross-repo integration pipeline
+- **R6.2-ios** — Reference bridge components (web + iOS) (native iOS halves)
+- **X1-ios** — Debug overlay (message inspector) toggle in Harness apps
+- **X4** — Performance budget re-measurement vs S0.7 baseline
+
+## Status
+Pre-alpha. Names are placeholders pending a trademark check (OC-6). Licensed MIT (proposed).
